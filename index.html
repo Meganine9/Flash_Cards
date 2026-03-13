@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Terms&Definitions➡️Flashcards</h1>
+        <label class="input" for="input">Input</label>
+        <input type="text" name="input" id="input"  placeholder="Example: Array">
+
+        <label class="textbox" for="Definitions">Definitions</label>
+        <textarea name="Definitions" id="definition" placeholder="Definitions go here!"></textarea>
+        
+        <button id="button" class="button" onclick="saveTerm()">Save Term</button>
+        <button id="button" class="button" onclick="displayCards()">Genrate Flashcards</button>
+        <button id="button" class="button" onclick="clearCards()">Clear All</button>
+        <div id="displayArea"></div>
+    </div>
+</body>
+</html>
